@@ -37,7 +37,7 @@
 
 🔹 **TagihQ**  
 > Aplikasi penagihan & transaksi (Flutter + Laravel)  
-🔗 https://github.com/eridev/tagihq
+🔗 Private / Internal Project
 
 🔹 **Kasmini**  
 > Mini POS system dengan banyak varian bisnis  
@@ -45,13 +45,13 @@
 
 🔹 **UtangQ**  
 > Sistem pencatatan piutang offline-first  
-🔗 https://github.com/eridev/utangq
+🔗 Private / Internal Project
 
 ---
 
 ## 📫 Connect With Me
 
-- 🌐 Website: https://yourdomain.com
+- 🌐 Website: https://eridevon.com
 - 💼 LinkedIn: https://linkedin.com/in/yourname
 - 📧 Email: your@email.com
 
