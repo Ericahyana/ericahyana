@@ -1,4 +1,4 @@
-# 👋 Hi, I'm EriDev
+# 👋 Hi, I'm Eri Cahyana
 
 🚀 Fullstack Developer | Flutter & Laravel Enthusiast  
 💡 Building scalable apps, clean architecture, and practical systems  
